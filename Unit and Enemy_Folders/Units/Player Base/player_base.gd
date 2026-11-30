@@ -4,18 +4,21 @@ var money_per_second: float = 1
 var MoneyUpgrade = 1
 @onready var label: Label = $Label 
 @onready var timer: Timer = $Timer
+var upgrade
 
 func _ready() -> void:
 	timer.timeout.connect(_on_timer_timeout)
 	update_money_display()
+	Autosave2._load()
+	upgrade = Autosave2.Saved.upgrade
 
 func _on_timer_timeout() -> void:
-		money += money_per_second * MoneyUpgrade
+		money += money_per_second  * MoneyUpgrade 
 		update_money_display()
 
 
 func update_money_display() -> void:
-	label.text = "Money: $" + str(int(money)) + "/160"
+	label.text = "Money: $" + str(int(money))
 	
 const Sword_unit = preload("res://Unit and Enemy_Folders/Units/Sword Unit/sword_unit.tscn")
 

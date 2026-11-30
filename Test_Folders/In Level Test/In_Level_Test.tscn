@@ -15,10 +15,10 @@ scale = Vector2(0.75, 0.75)
 script = ExtResource("4_uu02g")
 
 [node name="Label" type="Label" parent="CharacterBody2D" unique_id=1135156609]
-offset_left = -430.6667
-offset_top = -933.3334
-offset_right = 161.33331
-offset_bottom = -774.6667
+offset_left = -456.00003
+offset_top = -914.6667
+offset_right = 135.99997
+offset_bottom = -756.0
 
 [node name="Timer" type="Timer" parent="CharacterBody2D" unique_id=1772635595]
 wait_time = 0.25
@@ -30,9 +30,9 @@ scale = Vector2(0.75, 0.75)
 
 [node name="Button" type="Button" parent="." unique_id=87316449]
 offset_left = 593.0
-offset_top = 758.99994
+offset_top = 763.0
 offset_right = 921.00006
-offset_bottom = 1087.0
+offset_bottom = 1091.0
 scale = Vector2(0.35, 0.35)
 icon = ExtResource("6_uu02g")
 icon_alignment = 1

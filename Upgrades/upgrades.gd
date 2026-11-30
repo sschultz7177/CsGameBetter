@@ -1,12 +1,15 @@
 extends Node
-var upgrade: int = 0
+var upgrade
 
 func _ready() -> void:
-	var dict: Dictionary = AutosaveScript.load_game()
-	upgrade = dict["Upgrade:"]
+	Autosave2._load()
+	upgrade = Autosave2.Saved.upgrade
 
-func _on_button_pressed() -> void:
-	upgrade += 1     
+func _on_test_upgrade_pressed() -> void:
+	upgrade += 1    
+	print(upgrade) 
+
 
 func _exit_tree() -> void:
-	AutosaveScript.save_game({"Upgrade:": upgrade})
+	Autosave2.Saved.upgrade = upgrade
+	Autosave2._save()

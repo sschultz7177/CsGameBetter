@@ -17,3 +17,9 @@ texture = SubResource("CompressedTexture2D_iw1dx")
 visible = false
 position = Vector2(20, -166)
 shape = SubResource("RectangleShape2D_lk74j")
+
+[node name="HealthBar" type="Label" parent="." unique_id=459962933]
+offset_left = -104.0
+offset_top = -455.0
+offset_right = 130.0
+offset_bottom = -342.0
