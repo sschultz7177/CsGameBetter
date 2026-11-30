@@ -32,7 +32,9 @@ window/stretch/aspect="expand"
 
 folder_colors={
 "res://Menu_Folders/": "yellow",
+"res://Nodes/": "red",
 "res://Other_Files/": "gray",
+"res://Planets/": "pink",
 "res://Test_Folders/": "teal",
 "res://Unit and Enemy_Folders/": "purple"
 }

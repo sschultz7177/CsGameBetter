@@ -2,13 +2,13 @@
 
 [ext_resource type="Script" uid="uid://bqenbfu34dnxo" path="res://Unit and Enemy_Folders/Enemies/Enemy Base/enemy_base.gd" id="1_46n06"]
 [ext_resource type="Texture2D" uid="uid://d0pwelnwtaru4" path="res://Unit and Enemy_Folders/Enemies/Enemy Base/enemy base.png.png" id="1_84jui"]
-[ext_resource type="Script" uid="uid://cuo37hmahr7sk" path="res://Test_Folders/In Level Test/Health.gd" id="3_cnwev"]
+[ext_resource type="Script" uid="uid://cuo37hmahr7sk" path="res://Nodes/Health.gd" id="3_cnwev"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lk74j"]
 size = Vector2(226.5, 410.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_r3rgl"]
-size = Vector2(247, 394)
+size = Vector2(247, 483)
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=246855887]
 collision_layer = 16
@@ -25,10 +25,6 @@ position = Vector2(-115, -208)
 shape = SubResource("RectangleShape2D_lk74j")
 debug_color = Color(0.7366128, 0.22553915, 0.99999994, 0.41960785)
 
-[node name="Timer" type="Timer" parent="." unique_id=502937412]
-wait_time = 5.759
-autostart = true
-
 [node name="Health" type="Node" parent="." unique_id=2024583781]
 script = ExtResource("3_cnwev")
 PostDeathAction = 2
@@ -38,8 +34,6 @@ collision_layer = 8
 collision_mask = 32
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=1564366917]
-position = Vector2(-107.5, -171)
+position = Vector2(-107.5, -242.5)
 shape = SubResource("RectangleShape2D_r3rgl")
 debug_color = Color(0.5703915, 0.38989827, 1, 0.41960785)
-
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

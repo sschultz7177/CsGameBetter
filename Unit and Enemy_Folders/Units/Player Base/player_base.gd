@@ -1,6 +1,6 @@
 extends CharacterBody2D
 var money: float = 0.0
-var money_per_second: float = 1
+var money_per_second: float = 2
 var MoneyUpgrade = 1
 @onready var label: Label = $Label 
 @onready var timer: Timer = $Timer
