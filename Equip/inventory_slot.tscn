@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://vf0d2t23mdps"]
+
+[ext_resource type="Texture2D" uid="uid://d0dj317tt8l0n" path="res://Other_Files/Sprites/New Piskel-1.png (5).png" id="1_ufv1d"]
+[ext_resource type="Script" uid="uid://bbgt1viiw8jmt" path="res://Equip/Scripts/inventory_slot_ui.gd" id="2_slnpw"]
+[ext_resource type="Texture2D" uid="uid://cfukwqm51cpmd" path="res://Other_Files/icon.svg" id="3_e1tsk"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ufv1d"]
+
+[node name="InventorySlot" type="Button" unique_id=1076851607]
+custom_minimum_size = Vector2(200, 200)
+offset_left = 1.0
+offset_right = 36.0
+offset_bottom = 35.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_ufv1d")
+icon = ExtResource("1_ufv1d")
+expand_icon = true
+script = ExtResource("2_slnpw")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=842916188]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 0
+offset_left = 15.0
+offset_top = 7.0
+offset_right = 195.0
+offset_bottom = 187.0
+texture = ExtResource("3_e1tsk")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=1377243071]
+layout_mode = 0
+offset_left = 10.0
+offset_top = -150.0
+offset_right = 355.0
+offset_bottom = 195.0
+theme_override_font_sizes/font_size = 30
+text = "$9999"
+vertical_alignment = 2
