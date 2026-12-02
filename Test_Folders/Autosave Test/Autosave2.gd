@@ -1,6 +1,6 @@
 extends Node
 
-const save_location = "user://SaveFile2.json"
+const save_location = "user://SaveFile.json"
 var Saved: Dictionary = {
 	"upgrade": 0 ,
 	"wood": 0,

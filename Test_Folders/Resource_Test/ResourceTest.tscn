@@ -17,18 +17,21 @@ offset_left = 353.0
 offset_top = 474.0
 offset_right = 547.0
 offset_bottom = 580.0
+text = "Wood + 1"
 
 [node name="Scrap" type="Button" parent="." unique_id=1952645319]
 offset_left = 764.0
 offset_top = 471.0
 offset_right = 991.0
 offset_bottom = 589.0
+text = "Scrap + 1"
 
 [node name="Rock" type="Button" parent="." unique_id=480564133]
 offset_left = 1197.0
 offset_top = 474.0
 offset_right = 1432.0
 offset_bottom = 576.0
+text = "Rock + 1"
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Wood" to="." method="_on_wood_pressed"]

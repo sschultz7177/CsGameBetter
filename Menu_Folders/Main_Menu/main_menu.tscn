@@ -83,6 +83,14 @@ offset_right = 1699.0
 offset_bottom = 1015.0
 text = "Resource Test"
 
+[node name="Button" type="Button" parent="." unique_id=1086563378]
+layout_mode = 0
+offset_left = 1400.0
+offset_top = 958.0
+offset_right = 1530.0
+offset_bottom = 1020.0
+text = "Delete save"
+
 [connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="Equip" to="." method="_on_equip_pressed"]
 [connection signal="pressed" from="Upgrades" to="." method="_on_upgrades_pressed"]
@@ -90,3 +98,4 @@ text = "Resource Test"
 [connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="TestScene" to="." method="_on_test_scene_pressed"]
 [connection signal="pressed" from="ResourceTest" to="." method="_on_resource_test_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
