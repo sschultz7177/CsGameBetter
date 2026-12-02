@@ -21,3 +21,7 @@ func _on_quit_pressed() -> void:
 
 func _on_test_scene_pressed() -> void:
 	get_tree().change_scene_to_file("res://Test_Folders/In Level Test/In_Level_Test.tscn")
+
+
+func _on_resource_test_pressed() -> void:
+	get_tree().change_scene_to_file("res://Test_Folders/Resource_Test/ResourceTest.tscn")

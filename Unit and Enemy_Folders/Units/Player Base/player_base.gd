@@ -1,9 +1,9 @@
 extends CharacterBody2D
 var money: float = 0.0
-var money_per_second: float = 2
+var money_per_second: float = 1
 var MoneyUpgrade = 1
-@onready var label: Label = $Label 
-@onready var timer: Timer = $Timer
+@onready var label: Label = $MoneyLabel 
+@onready var timer: Timer = $MoneyTimer
 var upgrade
 
 func _ready() -> void:
@@ -13,7 +13,7 @@ func _ready() -> void:
 	upgrade = Autosave2.Saved.upgrade
 
 func _on_timer_timeout() -> void:
-		money += money_per_second  * MoneyUpgrade 
+		money += money_per_second * upgrade * MoneyUpgrade 
 		update_money_display()
 
 

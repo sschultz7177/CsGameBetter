@@ -1,17 +1,16 @@
 extends Node
 
-const save_location = "user://SaveFile.json"
+const save_location = "user://SaveFile2.json"
 var Saved: Dictionary = {
-	"upgrade": 0
-	
-	
-	
-	
+	"upgrade": 0 ,
+	"wood": 0,
+	"scrap": 0,
+	"rock": 0,
 }
-
 
 func _ready() -> void:
 	_load()
+
 
 
 
@@ -29,8 +28,19 @@ func _load():
 		
 		var save_data = data.duplicate()
 		Saved.upgrade = save_data.upgrade
+		Saved.wood = save_data.wood
+		Saved.scrap = save_data.scrap
+		Saved.rock = save_data.rock
+		
 
 
-# SAVING Autosave2.Saved.( your variable ) = ( your variable )
-#Autosave2._save()
-# LOADING Autosave2._load() 
+
+
+#func _exit_tree() -> void:
+	#Autosave2.Saved.variable = variable
+	#Autosave2._save()
+
+
+#func _ready() -> void:
+	#Autosave2._load()
+	#variable = Autosave2.Saved.variable
