@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="EquipUnit" format=3 uid="uid://d2qmie2psqqbp"]
+
+[ext_resource type="Script" uid="uid://bepiykaywpc4m" path="res://Equip/Scripts/item_data.gd" id="1_ugv6g"]
+
+[resource]
+script = ExtResource("1_ugv6g")
+metadata/_custom_type_script = "uid://bepiykaywpc4m"
