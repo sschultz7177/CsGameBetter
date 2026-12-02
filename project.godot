@@ -13,12 +13,13 @@ config_version=5
 config/name="CSgame"
 run/main_scene="uid://ddo8rna3fngyb"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://Other_Files/icon.svg"
+config/icon="res://Other_Files/Sprites/icon.svg"
 
 [autoload]
 
 AutosaveScript="*uid://c7hrrgk6hyhyw"
 GlobalScript="*uid://dtpdsctald00f"
+EquipSaveScript="*uid://cus0801v1ibxu"
 
 [display]
 

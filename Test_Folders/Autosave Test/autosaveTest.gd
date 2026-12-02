@@ -16,4 +16,5 @@ func _on_button_pressed() -> void:
 	count += 1     
 	update_label()  
 func _exit_tree() -> void:
+	print("sljdhf")
 	AutosaveScript.save_game({"Clicks:": count})
