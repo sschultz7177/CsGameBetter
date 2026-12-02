@@ -19,6 +19,7 @@ config/icon="res://Other_Files/Sprites/icon.svg"
 
 AutosaveScript="*uid://c7hrrgk6hyhyw"
 GlobalScript="*uid://dtpdsctald00f"
+Autosave2="*uid://d1oc46hcnhxoa"
 EquipSaveScript="*uid://cus0801v1ibxu"
 
 [display]

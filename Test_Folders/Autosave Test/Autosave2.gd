@@ -1,0 +1,46 @@
+extends Node
+
+const save_location = "user://SaveFile.json"
+var Saved: Dictionary = {
+	"upgrade": 0 ,
+	"wood": 0,
+	"scrap": 0,
+	"rock": 0,
+}
+
+func _ready() -> void:
+	_load()
+
+
+
+
+func _save():
+	var file = FileAccess.open(save_location, FileAccess.WRITE)
+	file.store_var(Saved.duplicate())
+	file.close()
+
+
+func _load():
+	if FileAccess.file_exists(save_location):
+		var file = FileAccess.open(save_location, FileAccess.READ)
+		var data = file.get_var()
+		file.close()
+		
+		var save_data = data.duplicate()
+		Saved.upgrade = save_data.upgrade
+		Saved.wood = save_data.wood
+		Saved.scrap = save_data.scrap
+		Saved.rock = save_data.rock
+		
+
+
+
+
+#func _exit_tree() -> void:
+	#Autosave2.Saved.variable = variable
+	#Autosave2._save()
+
+
+#func _ready() -> void:
+	#Autosave2._load()
+	#variable = Autosave2.Saved.variable
