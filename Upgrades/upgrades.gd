@@ -1,5 +1,5 @@
 extends Node
-var upgrade
+var upgrade 
 
 func _ready() -> void:
 	Autosave2._load()

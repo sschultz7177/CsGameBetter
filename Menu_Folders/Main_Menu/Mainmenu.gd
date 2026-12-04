@@ -28,7 +28,7 @@ func _on_resource_test_pressed() -> void:
 
 
 func _on_button_pressed() -> void:
-	var file_path = "user://SaveFile.json"
+	var file_path = "user://SaveFile.txt"
 	
 	# Check if the file exists before trying to delete it
 	if FileAccess.file_exists(file_path):

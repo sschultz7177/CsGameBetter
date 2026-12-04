@@ -1,11 +1,12 @@
 extends Node
 
-const save_location = "user://SaveFile.json"
+const save_location = "user://SaveFile.txt"
 var Saved: Dictionary = {
-	"upgrade": 0 ,
-	"wood": 0,
-	"scrap": 0,
-	"rock": 0,
+	"upgrade": 1 ,
+	"wood": 5,
+	"scrap": 5,
+	"rock": 5,
+	"gems": 0,
 }
 
 func _ready() -> void:
@@ -31,6 +32,7 @@ func _load():
 		Saved.wood = save_data.wood
 		Saved.scrap = save_data.scrap
 		Saved.rock = save_data.rock
+		Saved.gems = save_data.gems
 		
 
 
