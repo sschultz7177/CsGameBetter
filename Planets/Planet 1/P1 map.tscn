@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b3b2pa1611g00"]
 
 [ext_resource type="Script" uid="uid://dmnffa70284dg" path="res://Planets/Planet 1/p_1_map.gd" id="1_gpqc6"]
+[ext_resource type="Script" uid="uid://ckooas5y5vrbj" path="res://Planets/Planet 1/level_1_button.gd" id="2_j2pfw"]
 
 [node name="P1Map" type="Node2D" unique_id=1029173838]
 script = ExtResource("1_gpqc6")
@@ -11,5 +12,6 @@ offset_top = 130.0
 offset_right = 263.0
 offset_bottom = 242.0
 text = "Level 1"
+script = ExtResource("2_j2pfw")
 
 [connection signal="pressed" from="level1_button" to="." method="_on_button_pressed"]

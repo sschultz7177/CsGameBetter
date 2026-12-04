@@ -16,4 +16,4 @@ func _on_conquer_button_pressed() -> void:
 
 
 func _on_close_button_pressed() -> void:
-	get_parent().queue_free()
+	queue_free()
