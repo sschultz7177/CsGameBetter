@@ -1,6 +1,5 @@
 class_name Health
 extends Node
-
 signal on_change (current : int, max : int)
 signal on_take_damage ()
 signal on_die ()
@@ -42,3 +41,4 @@ func die():
 		new_object.position = Vector2(1000, 540)
 		get_tree().current_scene.call_deferred("add_child", new_object)
 		get_parent().queue_free()
+		

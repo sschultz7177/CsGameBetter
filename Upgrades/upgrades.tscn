@@ -6,17 +6,26 @@
 script = ExtResource("1_4b1pq")
 
 [node name="back" type="Button" parent="." unique_id=612934181]
-offset_left = 2.0
-offset_top = 12.0
-offset_right = 105.0
-offset_bottom = 49.0
+offset_left = 30.0
+offset_top = 16.0
+offset_right = 133.0
+offset_bottom = 53.0
 text = "Back"
 
 [node name="Test upgrade" type="Button" parent="." unique_id=1605357518]
-offset_left = 335.0
-offset_top = 108.0
-offset_right = 537.0
-offset_bottom = 154.0
+offset_left = 41.0
+offset_top = 159.0
+offset_right = 183.0
+offset_bottom = 197.0
+text = "Money upgrade"
+
+[node name="Button" type="Button" parent="." unique_id=285876919]
+offset_left = 44.0
+offset_top = 231.0
+offset_right = 184.0
+offset_bottom = 273.0
+text = "Health upgrade"
 
 [connection signal="pressed" from="back" to="." method="_on_back_pressed"]
 [connection signal="pressed" from="Test upgrade" to="." method="_on_test_upgrade_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

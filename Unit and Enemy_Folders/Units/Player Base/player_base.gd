@@ -4,16 +4,16 @@ var money_per_second: float = 1
 var MoneyUpgrade = 1
 @onready var label: Label = $MoneyLabel 
 @onready var timer: Timer = $MoneyTimer
-var upgrade
+var upgradeMoney
 
 func _ready() -> void:
 	timer.timeout.connect(_on_timer_timeout)
 	update_money_display()
 	Autosave2._load()
-	upgrade = Autosave2.Saved.upgrade
+	upgradeMoney = Autosave2.Saved.upgradeMoney
 
 func _on_timer_timeout() -> void:
-		money += money_per_second * upgrade * MoneyUpgrade 
+		money += money_per_second * upgradeMoney * MoneyUpgrade 
 		update_money_display()
 
 
