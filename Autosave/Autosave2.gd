@@ -1,11 +1,14 @@
 extends Node
 
-const save_location = "user://SaveFile.json"
+const save_location = "user://SaveFile.txt"
 var Saved: Dictionary = {
-	"upgrade": 0 ,
-	"wood": 0,
-	"scrap": 0,
-	"rock": 0,
+	"upgradeMoney": 1 ,
+	"wood": 5,
+	"scrap": 5,
+	"rock": 5,
+	"gems": 0,
+	"upgradeBaseHealth": 0,
+	"XP": 0,
 }
 
 func _ready() -> void:
@@ -27,11 +30,13 @@ func _load():
 		file.close()
 		
 		var save_data = data.duplicate()
-		Saved.upgrade = save_data.upgrade
+		Saved.upgradeMoney = save_data.upgradeMoney
 		Saved.wood = save_data.wood
 		Saved.scrap = save_data.scrap
 		Saved.rock = save_data.rock
-		
+		Saved.gems = save_data.gems
+		Saved.upgradeBaseHealth = save_data.upgradeBaseHealth
+		Saved.XP = save_data.XP
 
 
 

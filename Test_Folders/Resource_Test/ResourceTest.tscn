@@ -33,7 +33,15 @@ offset_right = 1432.0
 offset_bottom = 576.0
 text = "Rock + 1"
 
+[node name="Convert" type="Button" parent="." unique_id=1483250109]
+offset_left = 760.0
+offset_top = 823.0
+offset_right = 992.932
+offset_bottom = 922.8467
+text = "Convert to gems"
+
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Wood" to="." method="_on_wood_pressed"]
 [connection signal="pressed" from="Scrap" to="." method="_on_scrap_pressed"]
 [connection signal="pressed" from="Rock" to="." method="_on_rock_pressed"]
+[connection signal="pressed" from="Convert" to="." method="_on_convert_pressed"]

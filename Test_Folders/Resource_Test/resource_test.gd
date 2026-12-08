@@ -2,14 +2,14 @@ extends Node2D
 var wood
 var scrap 
 var rock 
-var gems 
-
+var gems: int
+var gemNum = [0, 0, 1, 2]
 func _ready() -> void:
 	Autosave2._load()
 	wood = Autosave2.Saved.wood
 	scrap = Autosave2.Saved.scrap
 	rock = Autosave2.Saved.rock
-
+	gems = Autosave2.Saved.gems
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
@@ -36,4 +36,15 @@ func _exit_tree() -> void:
 	Autosave2.Saved.wood = wood
 	Autosave2.Saved.scrap = scrap
 	Autosave2.Saved.rock = rock
+	Autosave2.Saved.gems = gems
+	
 	Autosave2._save()
+
+
+func _on_convert_pressed() -> void:
+	if wood >= 5 and rock >= 5 and scrap >= 5:
+		wood -= 5
+		rock -= 5 
+		scrap -= 5
+		gems += gemNum.pick_random()
+		print(gems)
