@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://by15kuuiadx8a"]
+
+[ext_resource type="Script" uid="uid://dtymr2h6rk2t8" path="res://Unit and Enemy_Folders/Units/Tank Unit/tank_unit.gd" id="1_svp3b"]
+[ext_resource type="Texture2D" uid="uid://4anlkogxipwr" path="res://Unit and Enemy_Folders/Units/Tank Unit/tank unit.png" id="2_tg0ut"]
+[ext_resource type="Script" uid="uid://cuo37hmahr7sk" path="res://Nodes/Health.gd" id="3_tg0ut"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23c0t"]
+atlas = ExtResource("2_tg0ut")
+region = Rect2(1160, 640, 1160, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vgu2b"]
+atlas = ExtResource("2_tg0ut")
+region = Rect2(0, 1280, 1160, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ffbuo"]
+atlas = ExtResource("2_tg0ut")
+region = Rect2(1160, 1280, 1160, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_83sv5"]
+atlas = ExtResource("2_tg0ut")
+region = Rect2(0, 1920, 1160, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wmks6"]
+atlas = ExtResource("2_tg0ut")
+region = Rect2(1160, 1920, 1160, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bex6j"]
+atlas = ExtResource("2_tg0ut")
+region = Rect2(0, 0, 1160, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oa5h0"]
+atlas = ExtResource("2_tg0ut")
+region = Rect2(1160, 0, 1160, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bcqk5"]
+atlas = ExtResource("2_tg0ut")
+region = Rect2(0, 0, 1160, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xipv8"]
+atlas = ExtResource("2_tg0ut")
+region = Rect2(0, 640, 1160, 640)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lk74j"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23c0t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vgu2b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ffbuo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_83sv5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wmks6")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bex6j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oa5h0")
+}],
+"loop": 0,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bcqk5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xipv8")
+}],
+"loop": 0,
+"name": &"move",
+"speed": 2.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_lk74j"]
+radius = 93374.19
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lk74j"]
+size = Vector2(491, 605)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r3rgl"]
+size = Vector2(395, 761)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_r3rgl"]
+radius = 1533.4226
+
+[node name="TankUnit" type="CharacterBody2D" unique_id=1829410585]
+collision_layer = 2
+script = ExtResource("1_svp3b")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=794543941]
+position = Vector2(-330, -318)
+sprite_frames = SubResource("SpriteFrames_lk74j")
+animation = &"attack"
+autoplay = "idle"
+frame = 4
+frame_progress = 1.0
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=2098095880]
+collision_layer = 0
+collision_mask = 16
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=586472357]
+visible = false
+shape = SubResource("CircleShape2D_lk74j")
+debug_color = Color(0.7149451, 0.4794224, 0.17305398, 0.41960785)
+
+[node name="Hurtbox" type="Area2D" parent="." unique_id=1946731951]
+collision_layer = 64
+collision_mask = 4
+
+[node name="HurtboxShape" type="CollisionShape2D" parent="Hurtbox" unique_id=1915987379]
+position = Vector2(3, -302)
+shape = SubResource("RectangleShape2D_lk74j")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=492002713]
+collision_layer = 32
+collision_mask = 8
+
+[node name="HitboxShape" type="CollisionShape2D" parent="Hitbox" unique_id=1828824185]
+position = Vector2(-721.5, -385.5)
+shape = SubResource("RectangleShape2D_r3rgl")
+disabled = true
+debug_color = Color(0.9999997, 0.012436264, 0.048550397, 0.41960785)
+
+[node name="AttackCooldown" type="Timer" parent="." unique_id=115003468]
+wait_time = 5.498
+one_shot = true
+
+[node name="Health" type="Node" parent="." unique_id=1439711064]
+script = ExtResource("3_tg0ut")
+max = 150
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=462987092]
+visible = false
+shape = SubResource("CircleShape2D_r3rgl")

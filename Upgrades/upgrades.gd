@@ -1,5 +1,6 @@
 extends Node
 var upgrade
+const player_base = preload("res://Unit and Enemy_Folders/Units/Player Base/player_base.gd")
 
 func _ready() -> void:
 	Autosave2._load()

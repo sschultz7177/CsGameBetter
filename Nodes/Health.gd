@@ -12,6 +12,7 @@ enum PostDeath {DestroyNode, Lose, Win}
 var current : int
 @export var max : int = 100
 
+
 @export var PostDeathAction : PostDeath
 
 func _ready():

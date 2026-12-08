@@ -4,6 +4,7 @@ signal shown
 signal hidden
 
 @onready var item_description: Label = $item_description
+var grabbed_slot_data: SlotData = null
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
