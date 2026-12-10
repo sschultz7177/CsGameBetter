@@ -5,9 +5,9 @@ signal on_take_damage ()
 signal on_die ()
 const win_screen = preload("res://Other_Files/Win Screen/win_screen.tscn")
 const lose_screen = preload("res://Other_Files/Lose Screen/lose_screen.tscn")
-
 enum PostDeath {DestroyNode, Lose, Win}
-
+var upgradeBaseBaseHealth
+var upgradeSwordHealth
 var current : int
 @export var max : int = 100
 
@@ -15,6 +15,15 @@ var current : int
 
 func _ready():
 	current = max
+	Autosave2._load()
+	upgradeBaseBaseHealth = Autosave2.Saved.upgradeBaseBaseHealth
+	upgradeSwordHealth = Autosave2.Saved.upgradeSwordHealth
+
+func _upgradeBaseBaseHealth():
+	current += upgradeBaseBaseHealth
+
+func _upgradeSwordHealth():
+	current += upgradeSwordHealth
 
 func take_damage(amount : int):
 	current -= amount

@@ -7,8 +7,9 @@ var Saved: Dictionary = {
 	"scrap": 5,
 	"rock": 5,
 	"gems": 0,
-	"upgradeBaseHealth": 0,
-	"XP": 0,
+	"upgradeBaseBaseHealth": 0,
+	"XP": 5000,
+	"upgradeSwordHealth": 0,
 }
 
 func _ready() -> void:
@@ -35,8 +36,9 @@ func _load():
 		Saved.scrap = save_data.scrap
 		Saved.rock = save_data.rock
 		Saved.gems = save_data.gems
-		Saved.upgradeBaseHealth = save_data.upgradeBaseHealth
+		Saved.upgradeBaseBaseHealth = save_data.upgradeBaseBaseHealth
 		Saved.XP = save_data.XP
+		Saved.upgradeSwordHealth = save_data.upgradeSwordHealth
 
 
 

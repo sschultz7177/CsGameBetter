@@ -26,6 +26,14 @@ offset_right = 184.0
 offset_bottom = 273.0
 text = "Health upgrade"
 
+[node name="upgradeSwordHealth" type="Button" parent="." unique_id=1140992277]
+offset_left = 33.0
+offset_top = 297.0
+offset_right = 206.0
+offset_bottom = 328.0
+text = "Upgrade Sword Health"
+
 [connection signal="pressed" from="back" to="." method="_on_back_pressed"]
 [connection signal="pressed" from="Test upgrade" to="." method="_on_test_upgrade_pressed"]
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="upgradeSwordHealth" to="." method="_on_upgrade_sword_health_pressed"]
