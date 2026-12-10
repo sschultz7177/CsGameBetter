@@ -115,3 +115,7 @@ func _on_animated_sprite_2d_frame_changed() -> void:
 		else:
 			if hitbox:
 				$Hitbox/HitboxShape.set_deferred("disabled", true)
+
+
+func _on_attack_cooldown_timeout() -> void:
+	pass # Replace with function body.

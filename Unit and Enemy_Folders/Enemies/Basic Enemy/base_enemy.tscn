@@ -239,7 +239,7 @@ size = Vector2(171, 331)
 
 [node name="BaseEnemy" type="CharacterBody2D" unique_id=1159031697]
 collision_layer = 16
-collision_mask = 2
+collision_mask = 0
 script = ExtResource("1_uu1nm")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1567447587]

@@ -4,6 +4,7 @@ var money_per_second: float = 600
 var MoneyUpgrade = 1
 @onready var label: Label = $MoneyLabel 
 @onready var timer: Timer = $MoneyTimer
+@onready var health: Node = $Health
 var upgradeMoney
 
 func _ready() -> void:

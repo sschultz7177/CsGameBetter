@@ -91,14 +91,15 @@ radius = 93374.19
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lk74j"]
 size = Vector2(491, 605)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_r3rgl"]
-size = Vector2(395, 761)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uvtap"]
+size = Vector2(359, 644)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_r3rgl"]
 radius = 1533.4226
 
 [node name="TankUnit" type="CharacterBody2D" unique_id=1829410585]
 collision_layer = 2
+collision_mask = 0
 script = ExtResource("1_svp3b")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=794543941]
@@ -130,11 +131,10 @@ shape = SubResource("RectangleShape2D_lk74j")
 collision_layer = 32
 collision_mask = 8
 
-[node name="HitboxShape" type="CollisionShape2D" parent="Hitbox" unique_id=1828824185]
-position = Vector2(-721.5, -385.5)
-shape = SubResource("RectangleShape2D_r3rgl")
+[node name="HitboxShape" type="CollisionShape2D" parent="Hitbox" unique_id=1241747620]
+position = Vector2(-742, -326)
+shape = SubResource("RectangleShape2D_uvtap")
 disabled = true
-debug_color = Color(0.9999997, 0.012436264, 0.048550397, 0.41960785)
 
 [node name="AttackCooldown" type="Timer" parent="." unique_id=115003468]
 wait_time = 5.498
@@ -147,3 +147,8 @@ max = 150
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=462987092]
 visible = false
 shape = SubResource("CircleShape2D_r3rgl")
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="frame_changed" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_frame_changed"]
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
+[connection signal="timeout" from="AttackCooldown" to="." method="_on_attack_cooldown_timeout"]

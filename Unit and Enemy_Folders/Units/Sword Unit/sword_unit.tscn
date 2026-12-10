@@ -136,6 +136,7 @@ size = Vector2(141, 312)
 
 [node name="Sword unit" type="CharacterBody2D" unique_id=1605307685 groups=["units"]]
 collision_layer = 2
+collision_mask = 0
 script = ExtResource("1_v45yd")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1606454188]
@@ -164,6 +165,7 @@ script = ExtResource("4_0sabc")
 
 [node name="Health" type="Node" parent="." unique_id=450757762]
 script = ExtResource("5_3t6q4")
+max = 123456758
 
 [node name="Hitbox" type="Area2D" parent="." unique_id=1079600753]
 collision_layer = 32

@@ -1,49 +1,61 @@
-[gd_scene format=3 uid="uid://dqmv4htti1tl2"]
+[gd_scene format=3 uid="uid://dl2panwtaoscw"]
 
-[ext_resource type="Script" uid="uid://0o4lihx6xy0w" path="res://Equip/equip.gd" id="1_a6hpc"]
-[ext_resource type="PackedScene" uid="uid://vf0d2t23mdps" path="res://Equip/inventory_slot.tscn" id="3_pgltj"]
-[ext_resource type="Script" uid="uid://gaiguylj5xbh" path="res://Equip/Scripts/inventory_ui.gd" id="3_sorsp"]
-[ext_resource type="Resource" uid="uid://dbdjpgcvmcv7k" path="res://Equip/equip_menu.tres" id="4_sorsp"]
+[ext_resource type="PackedScene" uid="uid://ox0udilb8c0y" path="res://Equip/equip_slot.tscn" id="1_2ujqr"]
+[ext_resource type="Script" uid="uid://dlw6v0e3c2xdr" path="res://Equip/Scripts/equip_manager.gd" id="1_lucx5"]
 
-[node name="Equip" type="Node2D" unique_id=876713418]
-script = ExtResource("1_a6hpc")
+[node name="EquipScreen" type="Control" unique_id=1402276894]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lucx5")
 
-[node name="Back" type="Button" parent="." unique_id=602902049]
-offset_left = 21.0
-offset_top = 14.0
-offset_right = 191.0
-offset_bottom = 72.0
-text = "Back"
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1917929534]
+layout_mode = 0
+offset_right = 1922.0
+offset_bottom = 1080.0
 
-[node name="PanelContainer" type="PanelContainer" parent="." unique_id=273807086]
-offset_left = 387.0
-offset_top = 116.0
-offset_right = 1403.0
-offset_bottom = 520.0
-
-[node name="GridContainer" type="GridContainer" parent="PanelContainer" unique_id=1061136899]
+[node name="EquippedGrid" type="GridContainer" parent="VBoxContainer" unique_id=1457767777]
 layout_mode = 2
 columns = 5
-script = ExtResource("3_sorsp")
-data = ExtResource("4_sorsp")
 
-[node name="InventorySlot" parent="PanelContainer/GridContainer" unique_id=1076851607 instance=ExtResource("3_pgltj")]
+[node name="EquipSlot" parent="VBoxContainer/EquippedGrid" unique_id=1818298036 instance=ExtResource("1_2ujqr")]
 layout_mode = 2
 
-[node name="item_description" type="Label" parent="." unique_id=254448162]
-custom_maximum_size = Vector2(400, 400)
-offset_left = 397.0
-offset_top = 533.0
-offset_right = 1396.0
-offset_bottom = 686.0
-theme_override_font_sizes/font_size = 35
-text = "kjfdhsgjljshkskhjdshjk jhgfkfdsg sghfdshjghjsghjghkjshdfkjshdfkjshdf kjhjdhsl sjhdflsdflksdj"
-autowrap_mode = 2
+[node name="EquipSlot3" parent="VBoxContainer/EquippedGrid" unique_id=1774847555 instance=ExtResource("1_2ujqr")]
+layout_mode = 2
 
-[node name="take_value" type="Label" parent="." unique_id=892777613]
-offset_left = 63.0
-offset_top = 262.0
-offset_right = 241.0
-offset_bottom = 400.0
+[node name="EquipSlot4" parent="VBoxContainer/EquippedGrid" unique_id=1749903709 instance=ExtResource("1_2ujqr")]
+layout_mode = 2
 
-[connection signal="pressed" from="Back" to="." method="_on_back_pressed"]
+[node name="EquipSlot5" parent="VBoxContainer/EquippedGrid" unique_id=1013068031 instance=ExtResource("1_2ujqr")]
+layout_mode = 2
+
+[node name="EquipSlot6" parent="VBoxContainer/EquippedGrid" unique_id=209909026 instance=ExtResource("1_2ujqr")]
+layout_mode = 2
+
+[node name="EquipSlot7" parent="VBoxContainer/EquippedGrid" unique_id=1216089526 instance=ExtResource("1_2ujqr")]
+layout_mode = 2
+
+[node name="EquipSlot8" parent="VBoxContainer/EquippedGrid" unique_id=782971958 instance=ExtResource("1_2ujqr")]
+layout_mode = 2
+
+[node name="EquipSlot9" parent="VBoxContainer/EquippedGrid" unique_id=825049983 instance=ExtResource("1_2ujqr")]
+layout_mode = 2
+
+[node name="EquipSlot10" parent="VBoxContainer/EquippedGrid" unique_id=1523882874 instance=ExtResource("1_2ujqr")]
+layout_mode = 2
+
+[node name="EquipSlot2" parent="VBoxContainer/EquippedGrid" unique_id=1188691395 instance=ExtResource("1_2ujqr")]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer" unique_id=227772017]
+layout_mode = 2
+vertical_scroll_mode = 0
+scroll_horizontal_by_default = true
+
+[node name="CollectionGrid" type="GridContainer" parent="VBoxContainer/ScrollContainer" unique_id=2070740948]
+layout_mode = 2
+columns = 1024

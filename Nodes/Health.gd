@@ -10,12 +10,13 @@ enum PostDeath {DestroyNode, Lose, Win}
 
 var current : int
 @export var max : int = 100
+var upgrade : int = 1
 
 
 @export var PostDeathAction : PostDeath
 
 func _ready():
-	current = max
+	current = max * upgrade
 
 func take_damage(amount : int):
 	current -= amount
