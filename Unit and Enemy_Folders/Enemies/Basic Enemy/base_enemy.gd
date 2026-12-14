@@ -91,7 +91,7 @@ func trigger_attack_sequence() -> void:
 func _on_animated_sprite_2d_animation_finished() -> void:
 	if current_state == State.ATTACK:
 		current_state = State.IDLE
-		animated_sprite.play("idle")
+		animated_sprite.play("idle") 
 		
 		if hitbox:
 			$Hitbox/HitboxShape.set_deferred("disabled", true)

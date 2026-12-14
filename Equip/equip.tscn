@@ -10,52 +10,78 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 1
 script = ExtResource("1_lucx5")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1917929534]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=684865471]
+custom_minimum_size = Vector2(20, 20)
 layout_mode = 0
-offset_right = 1922.0
-offset_bottom = 1080.0
+offset_right = 40.0
+offset_bottom = 40.0
 
-[node name="EquippedGrid" type="GridContainer" parent="VBoxContainer" unique_id=1457767777]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1917929534]
 layout_mode = 2
+
+[node name="EquippedGrid" type="GridContainer" parent="MarginContainer/VBoxContainer" unique_id=1457767777]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
 columns = 5
 
-[node name="EquipSlot" parent="VBoxContainer/EquippedGrid" unique_id=1818298036 instance=ExtResource("1_2ujqr")]
+[node name="EquipSlot" parent="MarginContainer/VBoxContainer/EquippedGrid" unique_id=1818298036 instance=ExtResource("1_2ujqr")]
 layout_mode = 2
 
-[node name="EquipSlot3" parent="VBoxContainer/EquippedGrid" unique_id=1774847555 instance=ExtResource("1_2ujqr")]
+[node name="EquipSlot3" parent="MarginContainer/VBoxContainer/EquippedGrid" unique_id=1774847555 instance=ExtResource("1_2ujqr")]
 layout_mode = 2
 
-[node name="EquipSlot4" parent="VBoxContainer/EquippedGrid" unique_id=1749903709 instance=ExtResource("1_2ujqr")]
+[node name="EquipSlot4" parent="MarginContainer/VBoxContainer/EquippedGrid" unique_id=1749903709 instance=ExtResource("1_2ujqr")]
 layout_mode = 2
 
-[node name="EquipSlot5" parent="VBoxContainer/EquippedGrid" unique_id=1013068031 instance=ExtResource("1_2ujqr")]
+[node name="EquipSlot5" parent="MarginContainer/VBoxContainer/EquippedGrid" unique_id=1013068031 instance=ExtResource("1_2ujqr")]
 layout_mode = 2
 
-[node name="EquipSlot6" parent="VBoxContainer/EquippedGrid" unique_id=209909026 instance=ExtResource("1_2ujqr")]
+[node name="EquipSlot6" parent="MarginContainer/VBoxContainer/EquippedGrid" unique_id=209909026 instance=ExtResource("1_2ujqr")]
 layout_mode = 2
 
-[node name="EquipSlot7" parent="VBoxContainer/EquippedGrid" unique_id=1216089526 instance=ExtResource("1_2ujqr")]
+[node name="EquipSlot7" parent="MarginContainer/VBoxContainer/EquippedGrid" unique_id=1216089526 instance=ExtResource("1_2ujqr")]
 layout_mode = 2
 
-[node name="EquipSlot8" parent="VBoxContainer/EquippedGrid" unique_id=782971958 instance=ExtResource("1_2ujqr")]
+[node name="EquipSlot8" parent="MarginContainer/VBoxContainer/EquippedGrid" unique_id=782971958 instance=ExtResource("1_2ujqr")]
 layout_mode = 2
 
-[node name="EquipSlot9" parent="VBoxContainer/EquippedGrid" unique_id=825049983 instance=ExtResource("1_2ujqr")]
+[node name="EquipSlot9" parent="MarginContainer/VBoxContainer/EquippedGrid" unique_id=825049983 instance=ExtResource("1_2ujqr")]
 layout_mode = 2
 
-[node name="EquipSlot10" parent="VBoxContainer/EquippedGrid" unique_id=1523882874 instance=ExtResource("1_2ujqr")]
+[node name="EquipSlot10" parent="MarginContainer/VBoxContainer/EquippedGrid" unique_id=1523882874 instance=ExtResource("1_2ujqr")]
 layout_mode = 2
 
-[node name="EquipSlot2" parent="VBoxContainer/EquippedGrid" unique_id=1188691395 instance=ExtResource("1_2ujqr")]
+[node name="EquipSlot2" parent="MarginContainer/VBoxContainer/EquippedGrid" unique_id=1188691395 instance=ExtResource("1_2ujqr")]
 layout_mode = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer" unique_id=227772017]
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1876194147]
 layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer" unique_id=227772017]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 4.3
 vertical_scroll_mode = 0
 scroll_horizontal_by_default = true
 
-[node name="CollectionGrid" type="GridContainer" parent="VBoxContainer/ScrollContainer" unique_id=2070740948]
+[node name="UnlockedGrid" type="GridContainer" parent="MarginContainer/VBoxContainer/ScrollContainer" unique_id=2070740948]
+unique_name_in_owner = true
 layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
 columns = 1024
+
+[node name="EquipSlot" parent="MarginContainer/VBoxContainer/ScrollContainer/UnlockedGrid" unique_id=945881352 instance=ExtResource("1_2ujqr")]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="." unique_id=1185981658]
+layout_mode = 0
+offset_left = 341.0
+offset_top = 399.0
+offset_right = 554.0
+offset_bottom = 497.0

@@ -1,6 +1,6 @@
 class_name UnitData 
-extends Node
+extends Resource
 
 @export var Name : String
 @export var cost : int
-@export var texture : Texture2D
+@export var icon : Texture2D

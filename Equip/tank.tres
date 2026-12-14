@@ -1,8 +1,14 @@
-[gd_resource type="Resource" format=3 uid="uid://bpwfbs283j6iq"]
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://bpwfbs283j6iq"]
 
 [ext_resource type="Script" uid="uid://d2sxkm6fq0rlh" path="res://Equip/Scripts/unit_data.gd" id="1_1e246"]
+[ext_resource type="Texture2D" uid="uid://4anlkogxipwr" path="res://Unit and Enemy_Folders/Units/Tank Unit/tank unit.png" id="2_kknaa"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lucx5"]
+atlas = ExtResource("2_kknaa")
+region = Rect2(634.90424, 24.249054, 575.8112, 656.2173)
 
 [resource]
 script = ExtResource("1_1e246")
 Name = "Tank Unit"
 cost = 1000
+icon = SubResource("AtlasTexture_lucx5")
