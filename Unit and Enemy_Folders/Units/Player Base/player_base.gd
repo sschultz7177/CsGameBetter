@@ -1,17 +1,22 @@
 extends CharacterBody2D
 var money: float = 0.0
-var money_per_second: float = 600
-var MoneyUpgrade = 1
+var money_per_second: float = 1
+var MoneyUpgrade : int = 1
 @onready var label: Label = $MoneyLabel 
 @onready var timer: Timer = $MoneyTimer
 @onready var health: Node = $Health
-var upgradeMoney
+var upgradeMoney : int = 1
+var upgradeBaseBaseHealth: int 
 
 func _ready() -> void:
 	timer.timeout.connect(_on_timer_timeout)
 	update_money_display()
 	Autosave2._load()
 	upgradeMoney = Autosave2.Saved.upgradeMoney
+	upgradeBaseBaseHealth = Autosave2.Saved.upgradeBaseBaseHealth
+	if upgradeBaseBaseHealth > 0:
+		health._upgradeBaseBaseHealth()
+		
 
 func _on_timer_timeout() -> void:
 		money += money_per_second * upgradeMoney * MoneyUpgrade 

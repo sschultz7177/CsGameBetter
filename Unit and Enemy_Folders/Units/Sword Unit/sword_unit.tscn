@@ -165,7 +165,6 @@ script = ExtResource("4_0sabc")
 
 [node name="Health" type="Node" parent="." unique_id=450757762]
 script = ExtResource("5_3t6q4")
-max = 1
 
 [node name="Hitbox" type="Area2D" parent="." unique_id=1079600753]
 collision_layer = 32

@@ -2,8 +2,9 @@ extends CharacterBody2D
 
 @export var SPEED: float = 300.0
 @export var STOP_DISTANCE: float = 150.0
-@export var damage_amount: int =1
-
+@export var damage_amount: int = 30
+@onready var health: Node = $Health
+var upgradeSwordHealth: int
 enum State {IDLE, WALK, ATTACK}
 var current_state: State = State.IDLE
 var current_target: CharacterBody2D = null
@@ -19,7 +20,11 @@ func _ready() -> void:
 	var adjust: float = scale.x
 	STOP_DISTANCE *= adjust
 	SPEED *= adjust
-	
+	upgradeSwordHealth = Autosave2.Saved.upgradeSwordHealth
+	if upgradeSwordHealth > 0:
+		health._upgradeSwordHealth()
+
+
 	if hitbox:
 		hitbox.monitorable = true
 		$Hitbox/HitboxShape.set_deferred("disabled", true)

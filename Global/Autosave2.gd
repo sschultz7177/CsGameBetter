@@ -3,12 +3,13 @@ extends Node
 const save_location = "user://SaveFile.txt"
 var Saved: Dictionary = {
 	"upgradeMoney": 1 ,
-	"wood": 5,
-	"scrap": 5,
-	"rock": 5,
-	"gems": 0,
-	"upgradeBaseHealth": 0,
-	"XP": 0,
+	"wood": 50,
+	"scrap": 50,
+	"rock": 50,
+	"gems": 10,
+	"upgradeBaseBaseHealth": 0,
+	"XP": 5000,
+	"upgradeSwordHealth": 0,
 }
 
 func _ready() -> void:
@@ -35,8 +36,9 @@ func _load():
 		Saved.scrap = save_data.scrap
 		Saved.rock = save_data.rock
 		Saved.gems = save_data.gems
-		Saved.upgradeBaseHealth = save_data.upgradeBaseHealth
+		Saved.upgradeBaseBaseHealth = save_data.upgradeBaseBaseHealth
 		Saved.XP = save_data.XP
+		Saved.upgradeSwordHealth = save_data.upgradeSwordHealth
 
 
 
