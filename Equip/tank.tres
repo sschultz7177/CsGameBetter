@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://bpwfbs283j6iq"]
+
+[ext_resource type="Script" uid="uid://d2sxkm6fq0rlh" path="res://Equip/Scripts/unit_data.gd" id="1_1e246"]
+
+[resource]
+script = ExtResource("1_1e246")
+Name = "Tank Unit"
+cost = 1000

@@ -10,6 +10,8 @@ var upgradeBaseBaseHealth
 var upgradeSwordHealth
 var current : int
 @export var max : int = 100
+var upgrade : int = 1
+
 
 @export var PostDeathAction : PostDeath
 

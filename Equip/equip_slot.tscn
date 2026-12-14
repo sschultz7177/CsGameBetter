@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ox0udilb8c0y"]
+
+[ext_resource type="Script" uid="uid://bo3u3ve3rmebt" path="res://Equip/Scripts/equip_slot.gd" id="1_87r7u"]
+[ext_resource type="Texture2D" uid="uid://lihxoov2u8id" path="res://Other_Files/Sprites/equip frame.png" id="2_vnv2s"]
+[ext_resource type="Texture2D" uid="uid://cfukwqm51cpmd" path="res://Other_Files/Sprites/icon.svg" id="3_m3rjs"]
+
+[node name="EquipSlot" type="TextureButton" unique_id=1188691395]
+custom_minimum_size = Vector2(120, 120)
+offset_bottom = 120.0
+script = ExtResource("1_87r7u")
+
+[node name="Frame" type="TextureRect" parent="." unique_id=1039231793]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_vnv2s")
+
+[node name="UnitArt" type="TextureRect" parent="." unique_id=1880665770]
+custom_minimum_size = Vector2(120, 120)
+custom_maximum_size = Vector2(120, 120)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_m3rjs")
+
+[node name="Cost" type="Label" parent="." unique_id=1534887013]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_right = 46.0
+grow_vertical = 0
+text = "12123"

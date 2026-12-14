@@ -20,9 +20,7 @@ func _ready() -> void:
 	var adjust: float = scale.x
 	STOP_DISTANCE *= adjust
 	SPEED *= adjust
-	
-	if not animated_sprite.animation_finished.is_connected(_on_animated_sprite_2d_animation_finished):
-		animated_sprite.animation_finished.connect(_on_animated_sprite_2d_animation_finished)
+
 		
 	# Keep hitboxes off by default
 	if hitbox:

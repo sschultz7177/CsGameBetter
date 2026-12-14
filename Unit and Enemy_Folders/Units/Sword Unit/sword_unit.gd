@@ -20,6 +20,7 @@ func _ready() -> void:
 	var adjust: float = scale.x
 	STOP_DISTANCE *= adjust
 	SPEED *= adjust
+	upgradeSwordHealth = Autosave2.Saved.upgradeSwordHealth
 	if upgradeSwordHealth > 0:
 		health._upgradeSwordHealth()
 

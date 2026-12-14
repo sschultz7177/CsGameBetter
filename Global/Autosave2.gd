@@ -3,10 +3,10 @@ extends Node
 const save_location = "user://SaveFile.txt"
 var Saved: Dictionary = {
 	"upgradeMoney": 1 ,
-	"wood": 5,
-	"scrap": 5,
-	"rock": 5,
-	"gems": 0,
+	"wood": 50,
+	"scrap": 50,
+	"rock": 50,
+	"gems": 10,
 	"upgradeBaseBaseHealth": 0,
 	"XP": 5000,
 	"upgradeSwordHealth": 0,

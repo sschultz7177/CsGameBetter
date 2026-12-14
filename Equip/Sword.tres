@@ -1,12 +1,10 @@
-[gd_resource type="Resource" script_class="EquipUnit" format=3 uid="uid://d2qmie2psqqbp"]
+[gd_resource type="Resource" format=3 uid="uid://d2qmie2psqqbp"]
 
-[ext_resource type="Script" uid="uid://bepiykaywpc4m" path="res://Equip/Scripts/item_data.gd" id="1_ugv6g"]
-[ext_resource type="Texture2D" uid="uid://bwshrsk0kl0m0" path="res://Other_Files/Sprites/sword idle.png.png" id="2_vjtoq"]
+[ext_resource type="Script" uid="uid://d2sxkm6fq0rlh" path="res://Equip/Scripts/unit_data.gd" id="1_kvidc"]
+[ext_resource type="Texture2D" uid="uid://bwshrsk0kl0m0" path="res://Other_Files/Sprites/sword idle.png.png" id="2_qw5bf"]
 
 [resource]
-script = ExtResource("1_ugv6g")
-name = "Sword unit"
-description = "A basic sword unit"
-texture = ExtResource("2_vjtoq")
-price = 20
-metadata/_custom_type_script = "uid://bepiykaywpc4m"
+script = ExtResource("1_kvidc")
+Name = "Sword Unit"
+cost = 20
+texture = ExtResource("2_qw5bf")

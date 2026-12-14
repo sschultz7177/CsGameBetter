@@ -41,3 +41,5 @@ func _on_upgrade_sword_health_pressed() -> void:
 	if XP >= 100:
 		XP -= 100
 		upgradeSwordHealth += 20
+		print(XP)
+		print(upgradeSwordHealth)

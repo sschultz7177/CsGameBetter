@@ -3,7 +3,7 @@ var wood
 var scrap 
 var rock 
 var gems: int
-var gemNum = [0, 0, 1, 2]
+var gemNum = [0, 0, 1, 1, 2]
 func _ready() -> void:
 	Autosave2._load()
 	wood = Autosave2.Saved.wood

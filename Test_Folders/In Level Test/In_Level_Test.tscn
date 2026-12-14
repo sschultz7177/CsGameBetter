@@ -66,6 +66,13 @@ offset_bottom = 119.0
 text = "Back
 "
 
+[node name="tank" type="Button" parent="." unique_id=514507155]
+offset_left = 739.0
+offset_top = 764.0
+offset_right = 864.0
+offset_bottom = 885.0
+
 [connection signal="pressed" from="Button" to="CharacterBody2D" method="_on_button_pressed"]
 [connection signal="pressed" from="MoneyUpgrade" to="CharacterBody2D" method="_on_money_upgrade_pressed"]
 [connection signal="pressed" from="BackButton" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="tank" to="CharacterBody2D" method="_on_tank_pressed"]
