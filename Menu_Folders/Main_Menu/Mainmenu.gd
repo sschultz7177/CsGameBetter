@@ -5,7 +5,7 @@ func _on_start_pressed() -> void:
 
 
 func _on_equip_pressed() -> void:
-	get_tree().change_scene_to_file("res://Equip/equip.tscn")
+	get_tree().change_scene_to_file("res://Equip/equip_menu.tscn")
 
 
 func _on_upgrades_pressed() -> void:

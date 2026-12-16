@@ -1,6 +1,10 @@
 class_name UnitData 
-extends Node
+extends Resource
+
+enum target {None, otherGuy}
 
 @export var Name : String
 @export var cost : int
-@export var texture : Texture2D
+@export var icon : Texture2D
+@export var description : String
+@export var targets : target

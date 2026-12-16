@@ -36,7 +36,7 @@ func _load():
 		Saved.scrap = save_data.scrap
 		Saved.rock = save_data.rock
 		Saved.gems = save_data.gems
-		Saved.upgradeBaseBaseHealth = save_data.upgradeBaseBaseHealth
+		Saved.upgradeBaseBaseHealth = save_data.upgradeBaseBaseHealth #if something wrong 1) add letter to save file name 2) delete save button in menu scene 3) 
 		Saved.XP = save_data.XP
 		Saved.upgradeSwordHealth = save_data.upgradeSwordHealth
 
