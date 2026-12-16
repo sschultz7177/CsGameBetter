@@ -17,3 +17,6 @@ func _on_level_1_button_pressed() -> void:
 
 func _on_back_pressed() -> void:
 	get_tree().change_scene_to_file("res://Menu_Folders/Map/map.tscn")
+
+func go_to_scene() -> void:
+	get_tree().change_scene_to_file("res://Planets/Planet 1/P1 L1.tscn")

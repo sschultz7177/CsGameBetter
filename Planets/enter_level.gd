@@ -24,7 +24,7 @@ func _on_conquer_button_pressed() -> void:
 		scrap -= 10
 		rock -= 10
 		gems -= 2
-		get_tree().change_scene_to_file("res://Planets/Planet 1/P1 L1.tscn")
+		get_parent().go_to_scene()
 	pass # Replace with function body.
 
 

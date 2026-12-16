@@ -8,6 +8,8 @@ var unit_data: UnitData
 var slot_index: int = -1 # -1 means it's in the collection; 0-7 means it's in the active deck
 
 func setup(data: UnitData, index: int = -1) -> void:
+	unit_data = data
+	slot_index = index
 	if data == null:
 		# Empty slot state: hide card visuals, keep slot size & drop target active
 		unit_art.visible = false
@@ -48,15 +50,15 @@ func _can_drop_data(_at_position: Vector2, data: Variant) -> bool:
 	# Only allow dropping onto the 8 active deck slots (slot_index 0 to 7)
 	if slot_index == -1:
 		return false
-	return typeof(data) == TYPE_DICTIONARY and data.has("card")
+	return typeof(data) == TYPE_DICTIONARY and data.has("unit")
 
 func _drop_data(_at_position: Vector2, data: Variant) -> void:
-	var dragged_unit: UnitData = data["card"]
+	var dragged_unit: UnitData = data["unit"]
 	var source_index: int = data["source_index"]
 
 	if source_index == -1:
 		# Dragged from Collection -> Active Deck
-		PlayerData.swap_from_collection(slot_index, dragged_unit)
+		PlayerData.swap_from_unlocked(slot_index, dragged_unit)
 	else:
 		# Dragged from Active Deck -> Another Active Deck Slot
 		PlayerData.swap_deck_positions(source_index, slot_index)

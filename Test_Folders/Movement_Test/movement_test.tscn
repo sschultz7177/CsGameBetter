@@ -16,3 +16,6 @@ position = Vector2(980, 651)
 
 [node name="BaseEnemy2" parent="." unique_id=452699409 instance=ExtResource("1_hlawd")]
 position = Vector2(92, 319)
+
+[node name="BaseEnemy3" parent="." unique_id=2093304448 instance=ExtResource("1_hlawd")]
+position = Vector2(88, 1001)

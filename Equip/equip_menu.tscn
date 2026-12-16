@@ -1,11 +1,23 @@
 [gd_scene format=3 uid="uid://df22ylrv7s3pr"]
 
+[ext_resource type="Script" uid="uid://dewom7kemg8sa" path="res://Equip/equip_menu.gd" id="1_fvmge"]
 [ext_resource type="PackedScene" uid="uid://dl2panwtaoscw" path="res://Equip/equip.tscn" id="1_w1l1f"]
 
 [node name="EquipMenu" type="Node2D" unique_id=1202916089]
+script = ExtResource("1_fvmge")
 
 [node name="Equip" parent="." unique_id=1402276894 instance=ExtResource("1_w1l1f")]
 offset_left = 337.0
 offset_top = 140.0
 offset_right = 337.0
 offset_bottom = 140.0
+metadata/_edit_use_anchors_ = true
+
+[node name="back" type="Button" parent="." unique_id=286382168]
+offset_left = 68.0
+offset_top = 26.0
+offset_right = 783.0
+offset_bottom = 109.0
+text = "back"
+
+[connection signal="pressed" from="back" to="." method="_on_back_pressed"]

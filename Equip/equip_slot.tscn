@@ -7,7 +7,6 @@
 [node name="EquipSlot" type="TextureButton" unique_id=1188691395]
 custom_minimum_size = Vector2(120, 120)
 offset_bottom = 120.0
-mouse_filter = 1
 script = ExtResource("1_87r7u")
 
 [node name="Frame" type="TextureRect" parent="." unique_id=1039231793]
