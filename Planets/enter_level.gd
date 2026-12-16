@@ -19,12 +19,7 @@ func _process(delta: float) -> void:
 
 
 func _on_conquer_button_pressed() -> void:
-	if wood >= 10 and scrap >= 10 and rock >= 10 and gems >= 2:
-		wood -= 10
-		scrap -= 10
-		rock -= 10
-		gems -= 2
-		get_parent().go_to_scene()
+
 	pass # Replace with function body.
 
 
