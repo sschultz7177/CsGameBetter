@@ -12,3 +12,4 @@ script = ExtResource("1_1e246")
 Name = "Tank Unit"
 cost = 1000
 icon = SubResource("AtlasTexture_lucx5")
+description = "tank guy"

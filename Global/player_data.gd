@@ -9,7 +9,6 @@ func _ready() -> void:
 	var sword: UnitData = preload("res://Equip/sword.tres")
 	var tank : UnitData = preload("res://Equip/tank.tres")
 	all_unlocked_units = [sword,tank]
-	equipped_loadout = [sword, tank]
 	equipped_loadout.resize(10)
 	
 
