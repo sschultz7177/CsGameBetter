@@ -1,6 +1,7 @@
 extends Control
 
 const UNIT_SLOT = preload("res://Equip/equip_slot.tscn")
+const SWORD_UNIT = preload("res://Unit and Enemy_Folders/Units/Sword Unit/sword_unit.tscn")
 
 @onready var active_loadout: GridContainer = %ActiveLoadout
 

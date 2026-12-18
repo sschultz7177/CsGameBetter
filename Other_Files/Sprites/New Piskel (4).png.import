@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4anlkogxipwr"
-path="res://.godot/imported/tank unit.png-7cdd1ce5c2dd5ad0870658743ab1f59e.ctex"
+uid="uid://bca5xc86u8ir8"
+path="res://.godot/imported/New Piskel (4).png-0fed3a3da2520965434983058687b9c3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Unit and Enemy_Folders/Units/Tank Unit/tank unit.png"
-dest_files=["res://.godot/imported/tank unit.png-7cdd1ce5c2dd5ad0870658743ab1f59e.ctex"]
+source_file="res://Other_Files/Sprites/New Piskel (4).png"
+dest_files=["res://.godot/imported/New Piskel (4).png-0fed3a3da2520965434983058687b9c3.ctex"]
 
 [params]
 

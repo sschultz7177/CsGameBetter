@@ -1,15 +1,17 @@
 [gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://bpwfbs283j6iq"]
 
 [ext_resource type="Script" uid="uid://d2sxkm6fq0rlh" path="res://Equip/Scripts/unit_data.gd" id="1_1e246"]
-[ext_resource type="Texture2D" uid="uid://4anlkogxipwr" path="res://Unit and Enemy_Folders/Units/Tank Unit/tank unit.png" id="2_kknaa"]
+[ext_resource type="Texture2D" uid="uid://b8xrl561oeokn" path="res://Unit and Enemy_Folders/Units/Tank Unit/New Piskel (4).png" id="1_44imm"]
+[ext_resource type="PackedScene" uid="uid://by15kuuiadx8a" path="res://Unit and Enemy_Folders/Units/Tank Unit/tank_unit.tscn" id="3_44imm"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_lucx5"]
-atlas = ExtResource("2_kknaa")
-region = Rect2(634.90424, 24.249054, 575.8112, 656.2173)
+atlas = ExtResource("1_44imm")
+region = Rect2(1506, 69, 471, 560)
 
 [resource]
 script = ExtResource("1_1e246")
-Name = "Tank Unit"
+Name = "Tank"
 cost = 1000
 icon = SubResource("AtlasTexture_lucx5")
 description = "tank guy"
+unit_scene = ExtResource("3_44imm")

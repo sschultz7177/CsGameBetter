@@ -1,44 +1,44 @@
 [gd_scene format=3 uid="uid://by15kuuiadx8a"]
 
 [ext_resource type="Script" uid="uid://dtymr2h6rk2t8" path="res://Unit and Enemy_Folders/Units/Tank Unit/tank_unit.gd" id="1_svp3b"]
-[ext_resource type="Texture2D" uid="uid://4anlkogxipwr" path="res://Unit and Enemy_Folders/Units/Tank Unit/tank unit.png" id="2_tg0ut"]
+[ext_resource type="Texture2D" uid="uid://b8xrl561oeokn" path="res://Unit and Enemy_Folders/Units/Tank Unit/New Piskel (4).png" id="2_tg0ut"]
 [ext_resource type="Script" uid="uid://cuo37hmahr7sk" path="res://Nodes/Health.gd" id="3_tg0ut"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_23c0t"]
 atlas = ExtResource("2_tg0ut")
-region = Rect2(1160, 640, 1160, 640)
+region = Rect2(2000, 640, 2000, 640)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vgu2b"]
 atlas = ExtResource("2_tg0ut")
-region = Rect2(0, 1280, 1160, 640)
+region = Rect2(0, 1280, 2000, 640)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ffbuo"]
 atlas = ExtResource("2_tg0ut")
-region = Rect2(1160, 1280, 1160, 640)
+region = Rect2(2000, 1280, 2000, 640)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_83sv5"]
 atlas = ExtResource("2_tg0ut")
-region = Rect2(0, 1920, 1160, 640)
+region = Rect2(0, 1920, 2000, 640)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wmks6"]
 atlas = ExtResource("2_tg0ut")
-region = Rect2(1160, 1920, 1160, 640)
+region = Rect2(2000, 1920, 2000, 640)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bex6j"]
 atlas = ExtResource("2_tg0ut")
-region = Rect2(0, 0, 1160, 640)
+region = Rect2(0, 0, 2000, 640)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_oa5h0"]
 atlas = ExtResource("2_tg0ut")
-region = Rect2(1160, 0, 1160, 640)
+region = Rect2(2000, 0, 2000, 640)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bcqk5"]
 atlas = ExtResource("2_tg0ut")
-region = Rect2(0, 0, 1160, 640)
+region = Rect2(2000, 0, 2000, 640)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xipv8"]
 atlas = ExtResource("2_tg0ut")
-region = Rect2(0, 640, 1160, 640)
+region = Rect2(0, 640, 2000, 640)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lk74j"]
 animations = [{
@@ -103,12 +103,12 @@ collision_mask = 0
 script = ExtResource("1_svp3b")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=794543941]
-position = Vector2(-330, -318)
+position = Vector2(-756, -325)
 sprite_frames = SubResource("SpriteFrames_lk74j")
 animation = &"attack"
 autoplay = "idle"
 frame = 4
-frame_progress = 1.0
+frame_progress = 0.39981097
 
 [node name="DetectionArea" type="Area2D" parent="." unique_id=2098095880]
 collision_layer = 0
@@ -132,7 +132,7 @@ collision_layer = 32
 collision_mask = 8
 
 [node name="HitboxShape" type="CollisionShape2D" parent="Hitbox" unique_id=1241747620]
-position = Vector2(-742, -326)
+position = Vector2(-1584, -326)
 shape = SubResource("RectangleShape2D_uvtap")
 disabled = true
 

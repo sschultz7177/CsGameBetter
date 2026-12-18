@@ -7,7 +7,8 @@
 script = ExtResource("1_o8ryu")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1521108888]
-scale = Vector2(1.178, 1)
+position = Vector2(131.50008, -29)
+scale = Vector2(1.4018073, 1.3157408)
 texture = ExtResource("1_gcv3c")
 
 [node name="Button" type="Button" parent="." unique_id=1714767400]

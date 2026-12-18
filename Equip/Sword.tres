@@ -2,9 +2,12 @@
 
 [ext_resource type="Script" uid="uid://d2sxkm6fq0rlh" path="res://Equip/Scripts/unit_data.gd" id="1_kvidc"]
 [ext_resource type="Texture2D" uid="uid://bwshrsk0kl0m0" path="res://Other_Files/Sprites/sword idle.png.png" id="2_qw5bf"]
+[ext_resource type="PackedScene" uid="uid://bno0ev04ylapr" path="res://Unit and Enemy_Folders/Units/Sword Unit/sword_unit.tscn" id="3_qw5bf"]
 
 [resource]
 script = ExtResource("1_kvidc")
-Name = "Sword Unit"
+Name = "Sword"
 cost = 20
 icon = ExtResource("2_qw5bf")
+description = "Sword guy"
+unit_scene = ExtResource("3_qw5bf")

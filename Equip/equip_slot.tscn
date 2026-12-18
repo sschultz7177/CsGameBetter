@@ -37,3 +37,5 @@ offset_right = 53.0
 offset_bottom = -1.0
 grow_vertical = 0
 text = "12123"
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

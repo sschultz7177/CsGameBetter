@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @export var SPEED: float = 100.0
-@export var STOP_DISTANCE: float = 600.0
+@export var STOP_DISTANCE: float = 1780.0
 @export var damage_amount: int = 80
 
 enum State {IDLE, WALK, ATTACK}
